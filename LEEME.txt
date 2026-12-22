@@ -1,0 +1,14 @@
+VERSIÓN INTEGRADA — XV AÑOS DE MELANY GISELL
+
+Correcciones aplicadas:
+- Carruaje: fondo rectangular eliminado; ilustración transparente.
+- Texto «La magia nos reúne en un lugar especial para celebrar esta noche.» movido arriba del carruaje.
+- Ondas: fondo rectangular eliminado para integrarlas sobre el fondo azul noche.
+- Vestido: fondo claro rectangular eliminado para integrarlo sobre el fondo claro de la pantalla.
+- Se conservan los recursos gráficos originales suministrados, no se sustituyeron por ilustraciones nuevas.
+- Las imágenes corregidas están incrustadas en index.html.
+- musica.mp3 debe permanecer junto a index.html.
+
+Para probar: extrae el ZIP completo y abre index.html. Pulsa «Reproducir música» para iniciar el audio.
+La invitación original de Canva no se modifica. Esta versión web todavía debe probarse y publicarse.
+\n\nREPRODUCCIÓN DE MÚSICA (CORREGIDA)\n- musica.mp3 debe permanecer en la misma carpeta que index.html.\n- Abre la invitación desde el ZIP completamente extraído.\n- Toca el botón “Reproducir música”; los navegadores bloquean la reproducción automática hasta que el invitado interactúa.\n- Si no se escucha, comprueba que el volumen del dispositivo y del navegador no esté silenciado.\n
